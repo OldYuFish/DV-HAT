@@ -1,0 +1,380 @@
+{
+  "description": "Inventory of the original local data and caches; files are not bundled. Rebuilt caches may differ across package versions.",
+  "files": [
+    {
+      "path": "data/OGB/ogbg_molbace/mapping/mol.csv.gz",
+      "bytes": 16256,
+      "sha256": "7a7aed697887bbd1ddcca1aa9e83d069d39e09d800e5961d20b80f1704ba86b5"
+    },
+    {
+      "path": "data/OGB/ogbg_molbace/mapping/README.md",
+      "bytes": 322,
+      "sha256": "e6b64bdc76f68f18bb3c4c9c9826eefa64be48748848670f6c5a11835d618c3f"
+    },
+    {
+      "path": "data/OGB/ogbg_molbace/processed/geometric_data_processed.pt",
+      "bytes": 8242491,
+      "sha256": "dcc148a40508793129917443802d97a798a17e608fad7f1ca2e166f9ef3fa153"
+    },
+    {
+      "path": "data/OGB/ogbg_molbace/processed/pre_filter.pt",
+      "bytes": 1261,
+      "sha256": "fe7c8f11dba2284d2e9fcdc06d2333ee1a9f381570e210c4188fe6290f392192"
+    },
+    {
+      "path": "data/OGB/ogbg_molbace/processed/pre_transform.pt",
+      "bytes": 1261,
+      "sha256": "fe7c8f11dba2284d2e9fcdc06d2333ee1a9f381570e210c4188fe6290f392192"
+    },
+    {
+      "path": "data/OGB/ogbg_molbace/raw/edge-feat.csv.gz",
+      "bytes": 10220,
+      "sha256": "089c1ee7c5561a0e81623780d0808e10feb2aa789a48b1fef260ad3f3494013b"
+    },
+    {
+      "path": "data/OGB/ogbg_molbace/raw/edge.csv.gz",
+      "bytes": 25449,
+      "sha256": "014e9475134c9c20300fda5d8115bd0c5f192185cd74c6f8921afc28f6359ce7"
+    },
+    {
+      "path": "data/OGB/ogbg_molbace/raw/graph-label.csv.gz",
+      "bytes": 71,
+      "sha256": "a93fed4e7bf6ef1fe8b6bd79e5a4eb984d9a5ccaa4f51d6cb1accecff836b632"
+    },
+    {
+      "path": "data/OGB/ogbg_molbace/raw/node-feat.csv.gz",
+      "bytes": 23635,
+      "sha256": "bd031b6fd3d699c2ee4527e778e298bc0ae52439b9b720311789f83803a6025a"
+    },
+    {
+      "path": "data/OGB/ogbg_molbace/raw/num-edge-list.csv.gz",
+      "bytes": 1521,
+      "sha256": "78e201ed1abfd581096a3e5ba32a18ccca8e872f89c05bec1f9e52f25a7a5f76"
+    },
+    {
+      "path": "data/OGB/ogbg_molbace/raw/num-node-list.csv.gz",
+      "bytes": 1507,
+      "sha256": "ca6e661f0d4323c90543e9539971ba8695a763aac0df2e8e1c6d141985a9a2fa"
+    },
+    {
+      "path": "data/OGB/ogbg_molbace/RELEASE_v1.txt",
+      "bytes": 71,
+      "sha256": "e6f109fcccdf572054b90b9d42e25f5b0a9ea08580c3d5b437780d2642510a57"
+    },
+    {
+      "path": "data/OGB/ogbg_molbace/split/scaffold/test.csv.gz",
+      "bytes": 300,
+      "sha256": "8e6ede054b28f5953912996c1d59c0d8b0c7ef252b3f2679c251d205c8438755"
+    },
+    {
+      "path": "data/OGB/ogbg_molbace/split/scaffold/train.csv.gz",
+      "bytes": 2532,
+      "sha256": "5f20fb296650872fc91d8af37ed3afdd6d4cd32b52e53763d543bf1b6aa89b26"
+    },
+    {
+      "path": "data/OGB/ogbg_molbace/split/scaffold/valid.csv.gz",
+      "bytes": 314,
+      "sha256": "f06cb03da9a5f5609c4600f1e01148eb54779351086aede3305643335657bd66"
+    },
+    {
+      "path": "data/OGB/ogbg_molbbbp/mapping/mol.csv.gz",
+      "bytes": 39538,
+      "sha256": "7ec2b3b15450d30547e0f9ce2e17d1ba88f43f71e2a5a4e9df69bbb03c34c5c7"
+    },
+    {
+      "path": "data/OGB/ogbg_molbbbp/mapping/README.md",
+      "bytes": 322,
+      "sha256": "e6b64bdc76f68f18bb3c4c9c9826eefa64be48748848670f6c5a11835d618c3f"
+    },
+    {
+      "path": "data/OGB/ogbg_molbbbp/processed/geometric_data_processed.pt",
+      "bytes": 7856187,
+      "sha256": "00a588b71a03b7116f76fd216bad048f5346b05a5c2d5a30972de433b1e3a388"
+    },
+    {
+      "path": "data/OGB/ogbg_molbbbp/processed/pre_filter.pt",
+      "bytes": 1261,
+      "sha256": "fe7c8f11dba2284d2e9fcdc06d2333ee1a9f381570e210c4188fe6290f392192"
+    },
+    {
+      "path": "data/OGB/ogbg_molbbbp/processed/pre_transform.pt",
+      "bytes": 1261,
+      "sha256": "fe7c8f11dba2284d2e9fcdc06d2333ee1a9f381570e210c4188fe6290f392192"
+    },
+    {
+      "path": "data/OGB/ogbg_molbbbp/raw/edge-feat.csv.gz",
+      "bytes": 13478,
+      "sha256": "63c88ff2aa95429411dce45f9cba68a7e06bbc793524a9bc4ec13179a5cea125"
+    },
+    {
+      "path": "data/OGB/ogbg_molbbbp/raw/edge.csv.gz",
+      "bytes": 31762,
+      "sha256": "1b5843cd8221fda188809da6e60c1c27b4831cc01c568ecbe362e3532b1ccb25"
+    },
+    {
+      "path": "data/OGB/ogbg_molbbbp/raw/graph-label.csv.gz",
+      "bytes": 181,
+      "sha256": "99ae33f3f36ac7fed4a755c4912a170c0f1810e0688e6fba76d75831d4686f4f"
+    },
+    {
+      "path": "data/OGB/ogbg_molbbbp/raw/node-feat.csv.gz",
+      "bytes": 36959,
+      "sha256": "90b47004f3ce80a6495c8add546ae360d4c6e7356f5360664c0b041eac07df34"
+    },
+    {
+      "path": "data/OGB/ogbg_molbbbp/raw/num-edge-list.csv.gz",
+      "bytes": 2082,
+      "sha256": "552429af844e8d806155bb5e8bd59308528dc8d7d34d6a3f19a27e0d910fc87f"
+    },
+    {
+      "path": "data/OGB/ogbg_molbbbp/raw/num-node-list.csv.gz",
+      "bytes": 2035,
+      "sha256": "859b4d14247fc8d03b50661d17b453a23d966e3bfa22b66edb46d2e54acf36d6"
+    },
+    {
+      "path": "data/OGB/ogbg_molbbbp/RELEASE_v1.txt",
+      "bytes": 71,
+      "sha256": "e6f109fcccdf572054b90b9d42e25f5b0a9ea08580c3d5b437780d2642510a57"
+    },
+    {
+      "path": "data/OGB/ogbg_molbbbp/split/scaffold/test.csv.gz",
+      "bytes": 402,
+      "sha256": "2561d4164f8e33163d6484bcce005578b7a3de3b00b4630c072bf56219a21451"
+    },
+    {
+      "path": "data/OGB/ogbg_molbbbp/split/scaffold/train.csv.gz",
+      "bytes": 3469,
+      "sha256": "e1ae77b817d05b63af3ec5aa7ab1e170ebebc0849cb7712fe11b29a48999cc75"
+    },
+    {
+      "path": "data/OGB/ogbg_molbbbp/split/scaffold/valid.csv.gz",
+      "bytes": 406,
+      "sha256": "0b20d30453c99a703a672e0c023bea9e198315db3c92c094cfc610b9853b8ca6"
+    },
+    {
+      "path": "data/TUDataset/IMDB-BINARY/processed/data.pt",
+      "bytes": 3117405,
+      "sha256": "0dfae015b9c280764cfe74ea59c8fb6cd93dd51c1f14ed3cbf2f2c67d2c34b73"
+    },
+    {
+      "path": "data/TUDataset/IMDB-BINARY/processed/pre_filter.pt",
+      "bytes": 1261,
+      "sha256": "fe7c8f11dba2284d2e9fcdc06d2333ee1a9f381570e210c4188fe6290f392192"
+    },
+    {
+      "path": "data/TUDataset/IMDB-BINARY/processed/pre_transform.pt",
+      "bytes": 1261,
+      "sha256": "fe7c8f11dba2284d2e9fcdc06d2333ee1a9f381570e210c4188fe6290f392192"
+    },
+    {
+      "path": "data/TUDataset/IMDB-BINARY/raw/IMDB-BINARY_A.txt",
+      "bytes": 4596012,
+      "sha256": "23c8964bab82f81469271186d721131714a265d0ca8c44ae048118da1d0c4092"
+    },
+    {
+      "path": "data/TUDataset/IMDB-BINARY/raw/IMDB-BINARY_graph_indicator.txt",
+      "bytes": 76924,
+      "sha256": "415cc3ba25b8c647dcf34d3de034f675ee070616f3b803be939cb26773489f26"
+    },
+    {
+      "path": "data/TUDataset/IMDB-BINARY/raw/IMDB-BINARY_graph_labels.txt",
+      "bytes": 2000,
+      "sha256": "63a44411fd6342b9c4429828c16e144a2a11ef5244e25bb60f0ffa8b3ee2ffce"
+    },
+    {
+      "path": "data/TUDataset/IMDB-MULTI/processed/data.pt",
+      "bytes": 3206301,
+      "sha256": "022c947201e83facc4bacf14aafd21e5b0b3a9e1c72b6f42c3c592f2900bb079"
+    },
+    {
+      "path": "data/TUDataset/IMDB-MULTI/processed/pre_filter.pt",
+      "bytes": 1261,
+      "sha256": "fe7c8f11dba2284d2e9fcdc06d2333ee1a9f381570e210c4188fe6290f392192"
+    },
+    {
+      "path": "data/TUDataset/IMDB-MULTI/processed/pre_transform.pt",
+      "bytes": 1261,
+      "sha256": "fe7c8f11dba2284d2e9fcdc06d2333ee1a9f381570e210c4188fe6290f392192"
+    },
+    {
+      "path": "data/TUDataset/IMDB-MULTI/raw/IMDB-MULTI_A.txt",
+      "bytes": 4702980,
+      "sha256": "fb538b23758d78df199272301e57dc74ad5754d6c3d79d5ed0a343193ddf4ec6"
+    },
+    {
+      "path": "data/TUDataset/IMDB-MULTI/raw/IMDB-MULTI_graph_indicator.txt",
+      "bytes": 82760,
+      "sha256": "0274532a0e47dad9cdd21c08995c2265e43040a2c2a3b36c62fdb790994571d3"
+    },
+    {
+      "path": "data/TUDataset/IMDB-MULTI/raw/IMDB-MULTI_graph_labels.txt",
+      "bytes": 3000,
+      "sha256": "613c2357b6b996f6f04b91697a99da87774820f9d08bf22813992f4c7afda855"
+    },
+    {
+      "path": "data/TUDataset/MUTAG/processed/data.pt",
+      "bytes": 341585,
+      "sha256": "cbe58e143f1b01a1ed944b978c29a55ba35e6b55b11c0a70d024076ff2ec7e7b"
+    },
+    {
+      "path": "data/TUDataset/MUTAG/processed/pre_filter.pt",
+      "bytes": 1261,
+      "sha256": "fe7c8f11dba2284d2e9fcdc06d2333ee1a9f381570e210c4188fe6290f392192"
+    },
+    {
+      "path": "data/TUDataset/MUTAG/processed/pre_transform.pt",
+      "bytes": 1261,
+      "sha256": "fe7c8f11dba2284d2e9fcdc06d2333ee1a9f381570e210c4188fe6290f392192"
+    },
+    {
+      "path": "data/TUDataset/MUTAG/raw/MUTAG_A.txt",
+      "bytes": 76940,
+      "sha256": "d9656ca7493f3445d737c711710bb36fd432dddd1c0ea32e1d4713c86ebd28e2"
+    },
+    {
+      "path": "data/TUDataset/MUTAG/raw/MUTAG_edge_labels.txt",
+      "bytes": 14884,
+      "sha256": "4669ce755075ff86c3240709345745886400908fa637a49310459b9c267b3e56"
+    },
+    {
+      "path": "data/TUDataset/MUTAG/raw/MUTAG_graph_indicator.txt",
+      "bytes": 11532,
+      "sha256": "7d520a4d6c7961c0cdeabe076d8fe27e795b6d373485c9a2b744987e560a2056"
+    },
+    {
+      "path": "data/TUDataset/MUTAG/raw/MUTAG_graph_labels.txt",
+      "bytes": 439,
+      "sha256": "a1518ea39ba3426bd42f57396b9c4baffe68e9adc718caeeab0119c6591a5f2c"
+    },
+    {
+      "path": "data/TUDataset/MUTAG/raw/MUTAG_node_labels.txt",
+      "bytes": 6742,
+      "sha256": "678f429965490e84dd27713017538c995fc05d1621beac910848b600015ee863"
+    },
+    {
+      "path": "data/TUDataset/MUTAG/raw/README.txt",
+      "bytes": 2611,
+      "sha256": "66de65e4826e112482ec680bbbdf7c0af56d826ce935c110786d130b79b76b06"
+    },
+    {
+      "path": "data/TUDataset/NCI1/processed/data.pt",
+      "bytes": 22548949,
+      "sha256": "21a06499cd9d3a1b4582a3af3d9e36f5f6c5c4eda146a0f92b39f930ec0cd0d8"
+    },
+    {
+      "path": "data/TUDataset/NCI1/processed/pre_filter.pt",
+      "bytes": 1261,
+      "sha256": "fe7c8f11dba2284d2e9fcdc06d2333ee1a9f381570e210c4188fe6290f392192"
+    },
+    {
+      "path": "data/TUDataset/NCI1/processed/pre_transform.pt",
+      "bytes": 1261,
+      "sha256": "fe7c8f11dba2284d2e9fcdc06d2333ee1a9f381570e210c4188fe6290f392192"
+    },
+    {
+      "path": "data/TUDataset/NCI1/raw/NCI1_A.txt",
+      "bytes": 3235898,
+      "sha256": "2c028eda59a5fe96e2265a63d9ac236901bd9a7dc658498be13cd704a703076d"
+    },
+    {
+      "path": "data/TUDataset/NCI1/raw/NCI1_graph_indicator.txt",
+      "bytes": 585267,
+      "sha256": "ffe5acfa754b057d5ce0dc725c5aadb631628161886cc040d38c719635257dc5"
+    },
+    {
+      "path": "data/TUDataset/NCI1/raw/NCI1_graph_labels.txt",
+      "bytes": 8220,
+      "sha256": "fae44681e70113f496256ae87eaac33b7836e3a97fe8e023933b84fde6a5c8a2"
+    },
+    {
+      "path": "data/TUDataset/NCI1/raw/NCI1_node_labels.txt",
+      "bytes": 245932,
+      "sha256": "dc0a22b6cbff0c939de00373e823977ba32b358f560e4288d7602f7b51407ee2"
+    },
+    {
+      "path": "data/TUDataset/NCI1/raw/README.txt",
+      "bytes": 2477,
+      "sha256": "1866d918409a22531ef00ff7b0f72200c3a06722342c23c5e3299cebb5cd8757"
+    },
+    {
+      "path": "data/TUDataset/PTC_MR/processed/data.pt",
+      "bytes": 691409,
+      "sha256": "77ddd6cef21755d557cf7ddde9ca3595e17e82dbf38fd68ded80a938d5e8e1a0"
+    },
+    {
+      "path": "data/TUDataset/PTC_MR/processed/pre_filter.pt",
+      "bytes": 1261,
+      "sha256": "fe7c8f11dba2284d2e9fcdc06d2333ee1a9f381570e210c4188fe6290f392192"
+    },
+    {
+      "path": "data/TUDataset/PTC_MR/processed/pre_transform.pt",
+      "bytes": 1261,
+      "sha256": "fe7c8f11dba2284d2e9fcdc06d2333ee1a9f381570e210c4188fe6290f392192"
+    },
+    {
+      "path": "data/TUDataset/PTC_MR/raw/PTC_MR_A.txt",
+      "bytes": 106642,
+      "sha256": "f79523ff94dfbef539e5602a8ac1931a50a2800f33fa1d30e5e31725289b5202"
+    },
+    {
+      "path": "data/TUDataset/PTC_MR/raw/PTC_MR_edge_labels.txt",
+      "bytes": 20216,
+      "sha256": "acee2f93b52175a329009dc837bea9db7c2a121c2ef0b1587b38bbe6fc9b8177"
+    },
+    {
+      "path": "data/TUDataset/PTC_MR/raw/PTC_MR_graph_indicator.txt",
+      "bytes": 18155,
+      "sha256": "d52754f3cbc54e29324f884b4c17200c16e06db0c499afae300b4fa1bb6d794b"
+    },
+    {
+      "path": "data/TUDataset/PTC_MR/raw/PTC_MR_graph_labels.txt",
+      "bytes": 880,
+      "sha256": "64210accbe4c6c027535b1294e0da652b1f539667f7a2d4bf5121dcd8b00a224"
+    },
+    {
+      "path": "data/TUDataset/PTC_MR/raw/PTC_MR_node_labels.txt",
+      "bytes": 9842,
+      "sha256": "cc50d1e1c5f4c98b2100cf50c5ddd88ff28b419a9180d531046b75ce22983235"
+    },
+    {
+      "path": "data/TUDataset/PTC_MR/raw/README.txt",
+      "bytes": 2462,
+      "sha256": "f0dcf17d5e115efb4db51d6be6ca629181ca9cdef9f975663dd054a3c779c52a"
+    },
+    {
+      "path": "hyperdata/IMDB-BINARY_hyper.pt",
+      "bytes": 8925628,
+      "sha256": "175270995d56246cd0ba36693ebe90879dfe8446612169d492d1775a5354c644"
+    },
+    {
+      "path": "hyperdata/IMDB-MULTI_hyper.pt",
+      "bytes": 9683093,
+      "sha256": "b315355fcdc1077b89bff6a5fe31266ee5315eee4999e90922b532f73cdc9e7c"
+    },
+    {
+      "path": "hyperdata/MUTAG_hyper.pt",
+      "bytes": 776763,
+      "sha256": "93b2a42df50d70ef7fc0f5885cad24edd86a07011e213442d8eac0a089a72886"
+    },
+    {
+      "path": "hyperdata/NCI1_hyper.pt",
+      "bytes": 34136989,
+      "sha256": "57abda2f1a7987919021c0806de306f60117a1b988b1fb3a323e09ef0d625146"
+    },
+    {
+      "path": "hyperdata/ogbg-molbace_hyper.pt",
+      "bytes": 12774517,
+      "sha256": "e20223db241ff6fda689460e0632e2895e8f96a5b0ec96bda80882989060f8b0"
+    },
+    {
+      "path": "hyperdata/ogbg-molbbbp_hyper.pt",
+      "bytes": 12664717,
+      "sha256": "31dccf7e86be58e618109eb3e51a6850eb81ddd20a967d4b7c374645298e386d"
+    },
+    {
+      "path": "hyperdata/PTC_MR_hyper.pt",
+      "bytes": 1399037,
+      "sha256": "f67e23b1cb2afd15cb6d0c98fc3019900fe6f1cd0cf15b16dbd94cd02e39ba4e"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+# Install PyTorch and its matching torch-scatter wheel first; see README.md.
+# These are dependency declarations, not a lockfile of the original experiments.
+torch
+torch-geometric
+torch-scatter
+numpy
+tqdm
+ogb

@@ -1,0 +1,30 @@
+# Downloaded datasets, generated hypergraphs, and experiment outputs
+/data/
+/hyperdata/
+/results/
+/checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.log
+
+# Python and local environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+*.egg-info/
+build/
+dist/
+
+# Editors, operating systems, and local credentials
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+.env
+.env.*
+!.env.example
